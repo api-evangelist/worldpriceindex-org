@@ -1,0 +1,31 @@
+aid: worldpriceindex-org
+name: World Price Index
+description: 'World Price Index is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/worldpriceindex-org/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://worldpriceindex.org
+- type: Documentation
+  url: https://worldpriceindex.org/docs/api
+x-submission-notes: 'OWNER SUBMISSION. World Price Index is a REST API for economic data: exchange rates,
+  inflation, GDP, interest rates, commodity prices and US energy data. Every response names its sources.
+  Free includes 250 requests a month with no card. Paid plans start at $19 a month and add Apple, Netflix,
+  Spotify, Adobe, iCloud+ and Revolut prices by country. OpenAPI file: https://api.worldpriceindex.org/api/openapi.json'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 53357; https://api.worldpriceindex.org/api/openapi.json
+  200 openapi ops~12
