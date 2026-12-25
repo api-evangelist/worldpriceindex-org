@@ -64,5 +64,163 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-World Price Index is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://worldpriceindex.org
+World Price Index publishes official prices, exchange rates and economic data for countries and territories, delivered both on worldpriceindex.org and as a REST API that returns JSON. The data set covers exchange rates, inflation, GDP, central bank interest rates, cost of living, average and minimum wages, unemployment, food, grocery, electricity and fuel prices, commodity prices, house prices and US EIA petroleum and natural gas series, with UK ONS indicators and Apple Store and subscription prices (Netflix, Spotify, Adobe, iCloud+, Revolut) priced country by country. Each figure names its source (World Bank, OECD, IMF, BIS, US EIA, ONS, Frankfurter and the retailers' own pricing pages) and the date it was last checked.
+
+**Areas:** Economic Data · Exchange Rates · Inflation · Prices · Commodities · Energy · Interest Rates · GDP · Country Data
+
+## World Price Index on APIs.io
+
+Everything profiled for World Price Index is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/worldpriceindex-org/](https://apis.io/providers/worldpriceindex-org/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [World Price Index Adobe API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-adobe-api/) — Adobe Creative Cloud plans and their prices by country. Paid plans only.
+- [World Price Index Apple products API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-apple-products-api/) — Official Apple Store prices by country: the product list, current prices and price history. Paid plans only.
+- [World Price Index Commodities API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-commodities-api/) — Monthly commodity prices from the World Bank, EIA petroleum and natural gas products, and the series available for each.
+- [World Price Index Commodity series API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-commodity-series-api/) — Observations for one commodity series.
+- [World Price Index Countries API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-countries-api/) — Supported countries with their ISO codes, currency and region, and a snapshot of each country's latest indicators.
+- [World Price Index FX API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-fx-api/) — Exchange rates between two currencies: daily rates from the European Central Bank and other central banks via Frankfurter.
+- [World Price Index I Cloud+ API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-icloud-api/) — iCloud+ storage plans and their prices by country. Paid plans only.
+- [World Price Index Indicators API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-indicators-api/) — Macro indicators from the World Bank, OECD, IMF, BIS, ILOSTAT, ONS and others, with source details and freshness.
+- [World Price Index Netflix API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-netflix-api/) — Netflix plans and their prices by country. Paid plans only.
+- [World Price Index Revolut API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-revolut-api/) — Revolut plans and their prices by country. Paid plans only from 25 January 2027.
+- [World Price Index Series API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-series-api/) — Country-level observations for one indicator.
+- [World Price Index Spotify API](https://apis.io/apis/worldpriceindex-org/worldpriceindex-org-spotify-api/) — Spotify Premium plans and their prices by country. Paid plans only from 25 January 2027.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [World Price Index Agentic Access](https://apis.io/agentic-access/worldpriceindex-org/worldpriceindex-org-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AdobePrice](https://apis.io/schemas/worldpriceindex-org/worldpriceindex-org-adobe-price/)
+- [CommoditySeries](https://apis.io/schemas/worldpriceindex-org/worldpriceindex-org-commodity-series/)
+- [ICloudPlusPrice](https://apis.io/schemas/worldpriceindex-org/worldpriceindex-org-icloud-plus-price/)
+- [NetflixPrice](https://apis.io/schemas/worldpriceindex-org/worldpriceindex-org-netflix-price/)
+- [RevolutPrice](https://apis.io/schemas/worldpriceindex-org/worldpriceindex-org-revolut-price/)
+- [SpotifyPrice](https://apis.io/schemas/worldpriceindex-org/worldpriceindex-org-spotify-price/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Worldpriceindex Org Context](https://apis.io/jsonld/worldpriceindex-org/worldpriceindex-org-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [World Price Index Openapi Overlay](https://apis.io/overlays/worldpriceindex-org/worldpriceindex-org-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [World Price Index API Rules](https://apis.io/rules/worldpriceindex-org/worldpriceindex-org-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [World Price Index Authentication](https://apis.io/security/worldpriceindex-org/worldpriceindex-org-authentication/)
+- [World Price Index Domain Security](https://apis.io/security/worldpriceindex-org/worldpriceindex-org-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [World Price Index Plans Pricing](https://apis.io/plans/worldpriceindex-org/worldpriceindex-org-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [World Price Index Rate Limits](https://apis.io/rate-limits/worldpriceindex-org/worldpriceindex-org-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://worldpriceindex.org)
+- [Documentation](https://worldpriceindex.org/docs/api)
+- [API reference](https://worldpriceindex.org/docs/api)
+- [Pricing](https://worldpriceindex.org/pricing)
+- [Support](https://worldpriceindex.org/contact)
+- [Terms of service](https://worldpriceindex.org/terms)
+- [Privacy policy](https://worldpriceindex.org/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.3** — strong · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 67.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 32.9 |
+| Developer ergonomics | 38.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 38.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 16.7** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/worldpriceindex-org/](https://apis.io/providers/worldpriceindex-org/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for World Price Index: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/worldpriceindex-org/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
